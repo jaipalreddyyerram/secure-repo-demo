@@ -1,7 +1,12 @@
 {
   "name": "secure-repo-demo",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "description": "Secure DevSecOps Demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
-    "lodash": "4.17.11"
+    "lodash": "^4.17.21"
   }
 }

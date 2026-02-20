@@ -1,3 +1,7 @@
-const API_KEY = "sk_test_1234567890abcdef";  // Fake secret (will trigger gitleaks)
+// Secure version (no hardcoded secrets)
 
-console.log("App running");
+function startApp() {
+    console.log("App running safely");
+}
+
+startApp();
